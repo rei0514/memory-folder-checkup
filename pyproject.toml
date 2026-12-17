@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "memory-folder-checkup"
+version = "0.1.0"
+description = "Read-only health check for AI agent memory files (MEMORY.md indexes, topic files, daily logs). Local only: sends nothing, rewrites nothing."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "rei0514" }]
+keywords = ["ai-agent", "memory", "markdown", "lint", "claude-code", "openclaw"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+memory-folder-checkup = "memory_folder_checkup.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/rei0514/memory-folder-checkup"
+
+[tool.setuptools.packages.find]
+where = ["src"]
